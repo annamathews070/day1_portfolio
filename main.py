@@ -11,3 +11,6 @@ if __name__ == "__main__":
 
 # wip summary
 # still working
+
+def summary() -> str:
+    return 'Day 2 summary'
