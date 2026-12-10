@@ -1,1 +1,3 @@
-Day 1 Git notes
+- Git stores snapshots (blob, tree, commit, tag)
+- Changes move: Working Directory -> Staging Area -> Repository
+- Conventional Commits keep history readable
