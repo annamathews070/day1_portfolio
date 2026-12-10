@@ -1,0 +1,2 @@
+- Practice Git branching and merging
+- Learn Agile and Scrum workflows
